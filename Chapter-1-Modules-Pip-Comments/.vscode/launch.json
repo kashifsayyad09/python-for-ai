@@ -1,0 +1,15 @@
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "name": "Python 3.14 - Debug",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "python": "C:\\Users\\Ali\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+            "console": "integratedTerminal"
+        }
+    ]
+}
